@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DebitCardActivationSuite">
+    <test name="Card Activation Tests">
+        <classes>
+            <class name="tests.CardActivationTest"/>
+        </classes>
+    </test>
+</suite>
